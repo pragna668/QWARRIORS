@@ -1,0 +1,84 @@
+{
+  "raw_rows": 6362620,
+  "raw_fraud": 8213,
+  "raw_fraud_rate_pct": 0.1291,
+  "fraud_by_type": {
+    "CASH_IN": {
+      "fraud": 0,
+      "rows": 1399284
+    },
+    "CASH_OUT": {
+      "fraud": 4116,
+      "rows": 2237500
+    },
+    "DEBIT": {
+      "fraud": 0,
+      "rows": 41432
+    },
+    "PAYMENT": {
+      "fraud": 0,
+      "rows": 2151495
+    },
+    "TRANSFER": {
+      "fraud": 4097,
+      "rows": 532909
+    }
+  },
+  "share_rows_sender_freq_gt1_full_data": 1.5e-05,
+  "share_rows_dest_count_gt1_full_data": 0.088891,
+  "tx_freq_1h_unique_values_in_subset": 1,
+  "feature_counts": {
+    "all": 17,
+    "no_synthetic": 14,
+    "no_artifacts": 10,
+    "no_synthetic_no_artifacts": 7
+  },
+  "splits": {
+    "train": {
+      "rows": 3000,
+      "fraud": 300,
+      "fraud_rate_pct": 10.0
+    },
+    "val": {
+      "rows": 1000,
+      "fraud": 100,
+      "fraud_rate_pct": 10.0
+    },
+    "test": {
+      "rows": 1000,
+      "fraud": 100,
+      "fraud_rate_pct": 10.0
+    },
+    "train_quantum": {
+      "rows": 600,
+      "fraud": 60,
+      "fraud_rate_pct": 10.0
+    }
+  },
+  "config": {
+    "seed": 42,
+    "n_total": 5000,
+    "fraud_rate_enriched": 0.1,
+    "restricted_to_fraud_types": true,
+    "synthetic_assumptions": {
+      "new_device_p": {
+        "fraud": 0.55,
+        "legit": 0.08
+      },
+      "odd_hour_p": {
+        "fraud": 0.35,
+        "legit": 0.1
+      },
+      "familiarity_beta": {
+        "fraud": [
+          2.0,
+          3.5
+        ],
+        "legit": [
+          3.5,
+          2.5
+        ]
+      }
+    }
+  }
+}

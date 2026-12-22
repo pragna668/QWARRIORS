@@ -1,0 +1,5 @@
+qiskit>=2.0
+qiskit-aer>=0.17
+qiskit-machine-learning>=0.9
+dimod>=0.12
+dwave-samplers>=1.4

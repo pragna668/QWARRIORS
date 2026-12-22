@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QWARRIORS | Quantum-Inspired & Simulated QML Fraud Lab</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">Q</div>
+      <div>
+        <h1>QWARRIORS Fraud Detection Lab</h1>
+        <p class="subtitle">Classical ML vs. QUBO Simulated Annealing vs. Simulated Quantum ML vs. Hybrid</p>
+      </div>
+    </div>
+    <div class="status-pill" id="api-status">Connecting...</div>
+  </header>
+
+  <div class="compliance-banner">
+    <strong>SIMULATION &amp; COMPLIANCE NOTICE:</strong>
+    All transactions are simulated using the public PaySim dataset plus tagged synthetic UPI context features.
+    QWARRIORS does <strong>NOT</strong> connect to NPCI, Google Pay, PhonePe, or Paytm.
+  </div>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="arena">Classical vs. Quantum Arena</button>
+    <button class="tab-btn" data-tab="simulator">Live Transaction Simulator (8-Model Card)</button>
+    <button class="tab-btn" data-tab="history">SQLite Monitoring Log</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: CLASSICAL VS QUANTUM ARENA -->
+    <section id="tab-arena" class="tab-panel active">
+      <div class="sim-disclosure">
+        <strong>Scientific Disclosure:</strong>
+        Quantum models (QSVC, QSVDD, VQC) run on a <strong>classical CPU statevector simulator</strong> —
+        measured latency reflects CPU simulation cost, <em>not</em> real QPU hardware speed.
+        Data is a 10%-fraud enriched PaySim subset; <code>no_artifacts</code> includes 3 synthetic UPI features.
+      </div>
+
+      <div class="controls-bar">
+        <label>
+          Feature Set (Ablation)
+          <select id="arena-feature-set">
+            <option value="no_artifacts" selected>no_artifacts (10 cls / 6 QUBO qubits)</option>
+            <option value="no_synthetic_no_artifacts">no_synthetic_no_artifacts (7 real / 6 qubits)</option>
+            <option value="all">all (17 features — ceiling check)</option>
+            <option value="no_synthetic">no_synthetic (14 real — ceiling check)</option>
+          </select>
+        </label>
+        <label>
+          Training Regime
+          <select id="arena-train-mode">
+            <option value="q600" selected>Matched Budget (q600 — 600 rows for all)</option>
+            <option value="best_available">Best Available (full 3000 classical + q600 quantum)</option>
+          </select>
+        </label>
+        <label class="checkbox-inline">
+          <input type="checkbox" id="arena-include-refs" />
+          Include Classical Kernel Refs (RBF-SVM &amp; One-Class SVM)
+        </label>
+      </div>
+
+      <div id="arena-empty" class="empty-state hidden">
+        Run the benchmark first: <code>python evaluation/run_benchmark.py</code>
+      </div>
+
+      <div id="arena-content">
+        <div class="family-legend">
+          <span class="leg-item"><i class="dot dot-cls"></i> Classical ML</span>
+          <span class="leg-item"><i class="dot dot-qnt"></i> Simulated Quantum (CPU)</span>
+          <span class="leg-item"><i class="dot dot-hyb"></i> Hybrid (Simulated Quantum + Classical)</span>
+          <span class="leg-note" id="qubo-pill"></span>
+        </div>
+
+        <div class="chart-grid">
+          <div class="card">
+            <h3>PR-AUC (Imbalance-First Metric, Mean ± Std)</h3>
+            <canvas id="chart-prauc"></canvas>
+          </div>
+          <div class="card">
+            <h3>Recall (Fraud Detection Rate at Calibrated t_flag)</h3>
+            <canvas id="chart-recall"></canvas>
+          </div>
+          <div class="card">
+            <h3>False Positive Rate (Lower is Better)</h3>
+            <canvas id="chart-fpr"></canvas>
+          </div>
+          <div class="card">
+            <h3>Single-Tx CPU Inference Latency (ms/tx, Log Scale)</h3>
+            <canvas id="chart-latency"></canvas>
+          </div>
+        </div>
+
+        <div class="card table-card">
+          <h3>Full Benchmark Table (Held-Out Test Set, 5 Seeds)</h3>
+          <div class="table-wrap">
+            <table id="arena-table">
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>Family</th>
+                  <th>Train</th>
+                  <th>Feats</th>
+                  <th>PR-AUC</th>
+                  <th>Recall</th>
+                  <th>FPR</th>
+                  <th>F1</th>
+                  <th>P @ 0.13%</th>
+                  <th>Latency (ms/tx)</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: REAL-TIME TRANSACTION SIMULATOR -->
+    <section id="tab-simulator" class="tab-panel">
+      <div class="sim-layout">
+        <div class="card sim-form-card">
+          <h3>Simulate / Inspect Transaction</h3>
+          <div class="preset-row">
+            <button type="button" class="btn-secondary" id="btn-preset-legit">Normal Daytime UPI</button>
+            <button type="button" class="btn-secondary" id="btn-preset-fraud">Odd-Hour New-Device Drain</button>
+            <button type="button" class="btn-secondary" id="btn-preset-borderline">Borderline High Transfer</button>
+          </div>
+
+          <div class="sample-loader">
+            <label>
+              Or Load Real Held-Out <code>test.csv</code> Row
+              <select id="test-sample-select">
+                <option value="">-- Select a test.csv sample --</option>
+              </select>
+            </label>
+          </div>
+
+          <form id="sim-form">
+            <div class="form-grid">
+              <label>Feature Set
+                <select name="feature_set" id="sim-feature-set">
+                  <option value="no_artifacts" selected>no_artifacts</option>
+                  <option value="no_synthetic_no_artifacts">no_synthetic_no_artifacts</option>
+                  <option value="all">all</option>
+                  <option value="no_synthetic">no_synthetic</option>
+                </select>
+              </label>
+              <label>Regime
+                <select name="train_mode" id="sim-train-mode">
+                  <option value="q600" selected>q600 (Matched)</option>
+                  <option value="best_available">full Classical + q600 Quantum</option>
+                </select>
+              </label>
+              <label>Tx Type
+                <select name="type" id="inp-type">
+                  <option value="TRANSFER">TRANSFER</option>
+                  <option value="CASH_OUT">CASH_OUT</option>
+                </select>
+              </label>
+              <label>Amount (INR / PaySim units)
+                <input type="number" step="any" name="amount" id="inp-amount" value="25000" required />
+              </label>
+              <label>Sender Old Balance
+                <input type="number" step="any" name="oldbalanceOrg" id="inp-old-org" value="80000" required />
+              </label>
+              <label>Sender New Balance
+                <input type="number" step="any" name="newbalanceOrig" id="inp-new-org" value="55000" required />
+              </label>
+              <label>Receiver Old Balance
+                <input type="number" step="any" name="oldbalanceDest" id="inp-old-dest" value="12000" required />
+              </label>
+              <label>Receiver New Balance
+                <input type="number" step="any" name="newbalanceDest" id="inp-new-dest" value="37000" required />
+              </label>
+              <label>Receiver 1h Tx Count
+                <input type="number" step="1" name="dest_tx_count_1h" id="inp-dest-cnt" value="1" required />
+              </label>
+              <label>New Device (Synthetic UPI)
+                <select name="syn_is_new_device" id="inp-new-dev">
+                  <option value="0">0 — Known Device</option>
+                  <option value="1">1 — New Device</option>
+                </select>
+              </label>
+              <label>Odd Hour 1–5 AM (Synthetic)
+                <select name="syn_is_odd_hour" id="inp-odd-hr">
+                  <option value="0">0 — Normal Hour</option>
+                  <option value="1">1 — Odd Hour</option>
+                </select>
+              </label>
+              <label>Beneficiary Familiarity (0–1, Synthetic)
+                <input type="number" step="0.01" min="0" max="1" name="syn_beneficiary_familiarity" id="inp-fam" value="0.72" required />
+              </label>
+            </div>
+            <input type="hidden" name="label" id="inp-label" value="Custom Simulated Tx" />
+            <button type="submit" class="btn-primary" id="btn-score">Score Across All 8 Models</button>
+          </form>
+        </div>
+
+        <div class="sim-results-col">
+          <div id="disagreement-banner" class="disagreement-banner hidden"></div>
+          <div id="hybrid-breakdown" class="card hidden"></div>
+          <div id="cards-grid" class="cards-grid">
+            <div class="card placeholder-card">
+              Submit a simulated transaction on the left to view side-by-side predictions, validation-calibrated risk tiers, and live CPU latency across all 8 models.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: SQLITE MONITORING LOG -->
+    <section id="tab-history" class="tab-panel">
+      <div class="kpi-row" id="history-kpis"></div>
+      <div class="card table-card">
+        <div class="table-header-row">
+          <h3>Persisted Transaction Log (<code>database/qwarriors.db</code>)</h3>
+          <button class="btn-secondary" id="btn-refresh-history">Refresh</button>
+        </div>
+        <div class="table-wrap">
+          <table id="history-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Timestamp (UTC)</th>
+                <th>Scenario / Label</th>
+                <th>Feature Set</th>
+                <th>Type</th>
+                <th>Amount</th>
+                <th>Consensus</th>
+                <th>Disagreement?</th>
+                <th>Score Spread</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

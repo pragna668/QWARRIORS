@@ -1,0 +1,4 @@
+feature_set,n_total_features,k_target,k_selected,solver,family,qubo_energy,exact_energy,optimality_gap,feasible_found,feasible_rate,runtime_s,val_pr_auc_xgb_full,val_pr_auc_xgb_q600,selected_features
+no_artifacts,10,6,6,Exact,Classical Exact,-1.896013,-1.896013,0.0,True,1.0,0.0009,0.8357,0.8062,log_amount|slog_oldbalanceDest|slog_newbalanceDest|syn_is_new_device|syn_beneficiary_familiarity|syn_is_odd_hour
+no_artifacts,10,6,6,Simulated Annealing,Quantum-Inspired Classical,-1.896013,-1.896013,-0.0,True,0.992,0.2005,0.8357,0.8062,log_amount|slog_oldbalanceDest|slog_newbalanceDest|syn_is_new_device|syn_beneficiary_familiarity|syn_is_odd_hour
+no_artifacts,10,6,6,QAOA (p=1),Simulated Quantum,-1.829622,-1.896013,0.066392,True,0.1758,1744.3532,0.8144,0.792,log_amount|slog_newbalanceDest|log_dest_tx_count_1h|syn_is_new_device|syn_beneficiary_familiarity|syn_is_odd_hour

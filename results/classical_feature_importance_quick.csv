@@ -1,0 +1,289 @@
+model,feature_set,train_set,feature,importance
+Logistic Regression,all,full,is_transfer,0.014032282491918171
+Logistic Regression,all,full,log_amount,0.01021157265825733
+Logistic Regression,all,full,slog_oldbalanceOrg,0.024658982261462643
+Logistic Regression,all,full,slog_newbalanceOrig,0.1433302098048559
+Logistic Regression,all,full,slog_oldbalanceDest,0.012381059488761005
+Logistic Regression,all,full,slog_newbalanceDest,0.021785005842081016
+Logistic Regression,all,full,log_amount_ratio,0.01773625156972414
+Logistic Regression,all,full,slog_err_orig,0.34601742493445004
+Logistic Regression,all,full,slog_err_dest,0.04250764582410973
+Logistic Regression,all,full,orig_drained,0.12495155320241662
+Logistic Regression,all,full,dest_empty,0.04963923163380941
+Logistic Regression,all,full,log_amount_velocity_1h,0.01021157265825733
+Logistic Regression,all,full,log_dest_tx_count_1h,0.025231992106820995
+Logistic Regression,all,full,log_dest_amount_velocity_1h,0.030585660592272815
+Logistic Regression,all,full,syn_is_new_device,0.04121341691603146
+Logistic Regression,all,full,syn_beneficiary_familiarity,0.047886407313075335
+Logistic Regression,all,full,syn_is_odd_hour,0.03761973070169604
+Random Forest,all,full,is_transfer,0.0022011868477551898
+Random Forest,all,full,log_amount,0.009654345650851237
+Random Forest,all,full,slog_oldbalanceOrg,0.10229158979656106
+Random Forest,all,full,slog_newbalanceOrig,0.03364289541491985
+Random Forest,all,full,slog_oldbalanceDest,0.017724197544844274
+Random Forest,all,full,slog_newbalanceDest,0.02783110499526477
+Random Forest,all,full,log_amount_ratio,0.28405626741536893
+Random Forest,all,full,slog_err_orig,0.34090173852050976
+Random Forest,all,full,slog_err_dest,0.012185637903118914
+Random Forest,all,full,orig_drained,0.10099814364551574
+Random Forest,all,full,dest_empty,0.03003041995303688
+Random Forest,all,full,log_amount_velocity_1h,0.010463251426245254
+Random Forest,all,full,log_dest_tx_count_1h,0.00033004119442752485
+Random Forest,all,full,log_dest_amount_velocity_1h,0.006812147505142763
+Random Forest,all,full,syn_is_new_device,0.012424844645240183
+Random Forest,all,full,syn_beneficiary_familiarity,0.007684350813914005
+Random Forest,all,full,syn_is_odd_hour,0.0007678367272837058
+XGBoost,all,full,is_transfer,0.0
+XGBoost,all,full,log_amount,0.028920593443876406
+XGBoost,all,full,slog_oldbalanceOrg,0.012504836722720855
+XGBoost,all,full,slog_newbalanceOrig,0.05998488302848733
+XGBoost,all,full,slog_oldbalanceDest,0.00036210476840082086
+XGBoost,all,full,slog_newbalanceDest,0.0009166063040824555
+XGBoost,all,full,log_amount_ratio,0.4663708623837668
+XGBoost,all,full,slog_err_orig,0.36481181044105937
+XGBoost,all,full,slog_err_dest,0.0039266109225641905
+XGBoost,all,full,orig_drained,0.05818004677395111
+XGBoost,all,full,dest_empty,0.0018343932924636509
+XGBoost,all,full,log_amount_velocity_1h,0.0006157777352929789
+XGBoost,all,full,log_dest_tx_count_1h,0.0
+XGBoost,all,full,log_dest_amount_velocity_1h,0.0006504001207379033
+XGBoost,all,full,syn_is_new_device,0.0005406039315363564
+XGBoost,all,full,syn_beneficiary_familiarity,0.0003804701310598009
+XGBoost,all,full,syn_is_odd_hour,0.0
+Logistic Regression,no_synthetic,full,is_transfer,0.03154350169222109
+Logistic Regression,no_synthetic,full,log_amount,0.004797634337762453
+Logistic Regression,no_synthetic,full,slog_oldbalanceOrg,0.014933681162586013
+Logistic Regression,no_synthetic,full,slog_newbalanceOrig,0.14211730300388284
+Logistic Regression,no_synthetic,full,slog_oldbalanceDest,0.009318433345170133
+Logistic Regression,no_synthetic,full,slog_newbalanceDest,0.027429756132633164
+Logistic Regression,no_synthetic,full,log_amount_ratio,0.010664587581912507
+Logistic Regression,no_synthetic,full,slog_err_orig,0.3937086228457477
+Logistic Regression,no_synthetic,full,slog_err_dest,0.039344328097685434
+Logistic Regression,no_synthetic,full,orig_drained,0.15876041995060058
+Logistic Regression,no_synthetic,full,dest_empty,0.06947442513263044
+Logistic Regression,no_synthetic,full,log_amount_velocity_1h,0.004797634337762453
+Logistic Regression,no_synthetic,full,log_dest_tx_count_1h,0.05062306499032239
+Logistic Regression,no_synthetic,full,log_dest_amount_velocity_1h,0.04248660738908272
+Random Forest,no_synthetic,full,is_transfer,0.004413304201985901
+Random Forest,no_synthetic,full,log_amount,0.014383236570621108
+Random Forest,no_synthetic,full,slog_oldbalanceOrg,0.15657159757256345
+Random Forest,no_synthetic,full,slog_newbalanceOrig,0.04923064243707185
+Random Forest,no_synthetic,full,slog_oldbalanceDest,0.011501927730884187
+Random Forest,no_synthetic,full,slog_newbalanceDest,0.03292660308932038
+Random Forest,no_synthetic,full,log_amount_ratio,0.26788315506206667
+Random Forest,no_synthetic,full,slog_err_orig,0.262778902297821
+Random Forest,no_synthetic,full,slog_err_dest,0.028736768707010783
+Random Forest,no_synthetic,full,orig_drained,0.09411636203555279
+Random Forest,no_synthetic,full,dest_empty,0.04736436974926552
+Random Forest,no_synthetic,full,log_amount_velocity_1h,0.020428108584757337
+Random Forest,no_synthetic,full,log_dest_tx_count_1h,0.0012358255054085846
+Random Forest,no_synthetic,full,log_dest_amount_velocity_1h,0.008429196455670529
+XGBoost,no_synthetic,full,is_transfer,0.0
+XGBoost,no_synthetic,full,log_amount,0.023958817606371044
+XGBoost,no_synthetic,full,slog_oldbalanceOrg,0.029320456260625988
+XGBoost,no_synthetic,full,slog_newbalanceOrig,0.08424143007729344
+XGBoost,no_synthetic,full,slog_oldbalanceDest,0.00038702824483870284
+XGBoost,no_synthetic,full,slog_newbalanceDest,0.012931761517978512
+XGBoost,no_synthetic,full,log_amount_ratio,0.27018786899943426
+XGBoost,no_synthetic,full,slog_err_orig,0.5136757197010469
+XGBoost,no_synthetic,full,slog_err_dest,0.022763278886230774
+XGBoost,no_synthetic,full,orig_drained,0.03899508862493457
+XGBoost,no_synthetic,full,dest_empty,0.0014854576746814944
+XGBoost,no_synthetic,full,log_amount_velocity_1h,0.000473105612421958
+XGBoost,no_synthetic,full,log_dest_tx_count_1h,0.0
+XGBoost,no_synthetic,full,log_dest_amount_velocity_1h,0.0015799867941423478
+Logistic Regression,no_artifacts,full,is_transfer,0.1339262224332135
+Logistic Regression,no_artifacts,full,log_amount,0.03967009094002893
+Logistic Regression,no_artifacts,full,slog_oldbalanceDest,0.016179634629066214
+Logistic Regression,no_artifacts,full,slog_newbalanceDest,0.19158153782338533
+Logistic Regression,no_artifacts,full,log_amount_velocity_1h,0.03967009094002893
+Logistic Regression,no_artifacts,full,log_dest_tx_count_1h,0.11244966795244567
+Logistic Regression,no_artifacts,full,log_dest_amount_velocity_1h,0.2141988029320589
+Logistic Regression,no_artifacts,full,syn_is_new_device,0.087222029590126
+Logistic Regression,no_artifacts,full,syn_beneficiary_familiarity,0.11527998056443836
+Logistic Regression,no_artifacts,full,syn_is_odd_hour,0.04982194219520808
+Random Forest,no_artifacts,full,is_transfer,0.07411483225755101
+Random Forest,no_artifacts,full,log_amount,0.0986610519120014
+Random Forest,no_artifacts,full,slog_oldbalanceDest,0.1691742843435455
+Random Forest,no_artifacts,full,slog_newbalanceDest,0.23602670448218688
+Random Forest,no_artifacts,full,log_amount_velocity_1h,0.09128215071422528
+Random Forest,no_artifacts,full,log_dest_tx_count_1h,0.008387572404506095
+Random Forest,no_artifacts,full,log_dest_amount_velocity_1h,0.05576493818365137
+Random Forest,no_artifacts,full,syn_is_new_device,0.1281963920253046
+Random Forest,no_artifacts,full,syn_beneficiary_familiarity,0.12439926118065323
+Random Forest,no_artifacts,full,syn_is_odd_hour,0.013992812496374612
+XGBoost,no_artifacts,full,is_transfer,0.11103201139970147
+XGBoost,no_artifacts,full,log_amount,0.08078088776877106
+XGBoost,no_artifacts,full,slog_oldbalanceDest,0.11106918979764187
+XGBoost,no_artifacts,full,slog_newbalanceDest,0.19039115699809553
+XGBoost,no_artifacts,full,log_amount_velocity_1h,0.08290811052916426
+XGBoost,no_artifacts,full,log_dest_tx_count_1h,0.03037543098280158
+XGBoost,no_artifacts,full,log_dest_amount_velocity_1h,0.03944751701117062
+XGBoost,no_artifacts,full,syn_is_new_device,0.2097099913411027
+XGBoost,no_artifacts,full,syn_beneficiary_familiarity,0.0757570505762986
+XGBoost,no_artifacts,full,syn_is_odd_hour,0.06852865359525231
+Logistic Regression,no_synthetic_no_artifacts,full,is_transfer,0.14962644020741014
+Logistic Regression,no_synthetic_no_artifacts,full,log_amount,0.06423949736868866
+Logistic Regression,no_synthetic_no_artifacts,full,slog_oldbalanceDest,0.004027850124898099
+Logistic Regression,no_synthetic_no_artifacts,full,slog_newbalanceDest,0.24793970459795556
+Logistic Regression,no_synthetic_no_artifacts,full,log_amount_velocity_1h,0.06423949736868864
+Logistic Regression,no_synthetic_no_artifacts,full,log_dest_tx_count_1h,0.16329552983357584
+Logistic Regression,no_synthetic_no_artifacts,full,log_dest_amount_velocity_1h,0.306631480498783
+Random Forest,no_synthetic_no_artifacts,full,is_transfer,0.11019874386977167
+Random Forest,no_synthetic_no_artifacts,full,log_amount,0.13277114430482675
+Random Forest,no_synthetic_no_artifacts,full,slog_oldbalanceDest,0.1956915230099824
+Random Forest,no_synthetic_no_artifacts,full,slog_newbalanceDest,0.31606967707601635
+Random Forest,no_synthetic_no_artifacts,full,log_amount_velocity_1h,0.13606264095014547
+Random Forest,no_synthetic_no_artifacts,full,log_dest_tx_count_1h,0.014162252507732391
+Random Forest,no_synthetic_no_artifacts,full,log_dest_amount_velocity_1h,0.09504401828152503
+XGBoost,no_synthetic_no_artifacts,full,is_transfer,0.2338709541926941
+XGBoost,no_synthetic_no_artifacts,full,log_amount,0.12659193622541404
+XGBoost,no_synthetic_no_artifacts,full,slog_oldbalanceDest,0.13225832630790146
+XGBoost,no_synthetic_no_artifacts,full,slog_newbalanceDest,0.2688566456320012
+XGBoost,no_synthetic_no_artifacts,full,log_amount_velocity_1h,0.10417240151827187
+XGBoost,no_synthetic_no_artifacts,full,log_dest_tx_count_1h,0.05580137318298732
+XGBoost,no_synthetic_no_artifacts,full,log_dest_amount_velocity_1h,0.07844836294073002
+Logistic Regression,all,q600,is_transfer,0.015587009830597253
+Logistic Regression,all,q600,log_amount,0.004769432570482179
+Logistic Regression,all,q600,slog_oldbalanceOrg,0.04165960353077726
+Logistic Regression,all,q600,slog_newbalanceOrig,0.1616483219515673
+Logistic Regression,all,q600,slog_oldbalanceDest,0.002000396472794088
+Logistic Regression,all,q600,slog_newbalanceDest,0.01164568114780113
+Logistic Regression,all,q600,log_amount_ratio,0.03600461501536238
+Logistic Regression,all,q600,slog_err_orig,0.3292629168765188
+Logistic Regression,all,q600,slog_err_dest,0.02482451779594576
+Logistic Regression,all,q600,orig_drained,0.11445070285913007
+Logistic Regression,all,q600,dest_empty,0.05084599634913707
+Logistic Regression,all,q600,log_amount_velocity_1h,0.004769432570482179
+Logistic Regression,all,q600,log_dest_tx_count_1h,0.003493415790937443
+Logistic Regression,all,q600,log_dest_amount_velocity_1h,0.06369163608406642
+Logistic Regression,all,q600,syn_is_new_device,0.0602845950451817
+Logistic Regression,all,q600,syn_beneficiary_familiarity,0.05822555551055689
+Logistic Regression,all,q600,syn_is_odd_hour,0.016836170598661906
+Random Forest,all,q600,is_transfer,0.0013454834688987815
+Random Forest,all,q600,log_amount,0.012845954117371544
+Random Forest,all,q600,slog_oldbalanceOrg,0.09162900368322299
+Random Forest,all,q600,slog_newbalanceOrig,0.047170674699688435
+Random Forest,all,q600,slog_oldbalanceDest,0.012011215513803734
+Random Forest,all,q600,slog_newbalanceDest,0.02080962720373564
+Random Forest,all,q600,log_amount_ratio,0.25620890830808224
+Random Forest,all,q600,slog_err_orig,0.32325204509600425
+Random Forest,all,q600,slog_err_dest,0.01418956592301545
+Random Forest,all,q600,orig_drained,0.12658304589173455
+Random Forest,all,q600,dest_empty,0.0376143574897119
+Random Forest,all,q600,log_amount_velocity_1h,0.013128517218651482
+Random Forest,all,q600,log_dest_tx_count_1h,0.0006134882669185117
+Random Forest,all,q600,log_dest_amount_velocity_1h,0.012473443026015652
+Random Forest,all,q600,syn_is_new_device,0.013218941180116841
+Random Forest,all,q600,syn_beneficiary_familiarity,0.01678729017336347
+Random Forest,all,q600,syn_is_odd_hour,0.00011843873966457208
+XGBoost,all,q600,is_transfer,0.0
+XGBoost,all,q600,log_amount,0.001014570924781386
+XGBoost,all,q600,slog_oldbalanceOrg,0.0011767581878328265
+XGBoost,all,q600,slog_newbalanceOrig,0.16700105144541927
+XGBoost,all,q600,slog_oldbalanceDest,0.0007516243393983912
+XGBoost,all,q600,slog_newbalanceDest,0.0
+XGBoost,all,q600,log_amount_ratio,0.3424948109828226
+XGBoost,all,q600,slog_err_orig,0.47781547261545354
+XGBoost,all,q600,slog_err_dest,0.0006254794341229281
+XGBoost,all,q600,orig_drained,0.007873363687031261
+XGBoost,all,q600,dest_empty,0.0
+XGBoost,all,q600,log_amount_velocity_1h,0.0
+XGBoost,all,q600,log_dest_tx_count_1h,0.0
+XGBoost,all,q600,log_dest_amount_velocity_1h,0.0
+XGBoost,all,q600,syn_is_new_device,0.0
+XGBoost,all,q600,syn_beneficiary_familiarity,0.0012468683831378237
+XGBoost,all,q600,syn_is_odd_hour,0.0
+Logistic Regression,no_synthetic,q600,is_transfer,0.018182621142731916
+Logistic Regression,no_synthetic,q600,log_amount,0.001837019774034842
+Logistic Regression,no_synthetic,q600,slog_oldbalanceOrg,0.04077840202288088
+Logistic Regression,no_synthetic,q600,slog_newbalanceOrig,0.19473457933325544
+Logistic Regression,no_synthetic,q600,slog_oldbalanceDest,0.006786970922087984
+Logistic Regression,no_synthetic,q600,slog_newbalanceDest,0.018070039598646365
+Logistic Regression,no_synthetic,q600,log_amount_ratio,0.036335594804942674
+Logistic Regression,no_synthetic,q600,slog_err_orig,0.3976173634205016
+Logistic Regression,no_synthetic,q600,slog_err_dest,0.026749868869851062
+Logistic Regression,no_synthetic,q600,orig_drained,0.14097168354714887
+Logistic Regression,no_synthetic,q600,dest_empty,0.058415493025080596
+Logistic Regression,no_synthetic,q600,log_amount_velocity_1h,0.001837019774034842
+Logistic Regression,no_synthetic,q600,log_dest_tx_count_1h,0.0081945233465579
+Logistic Regression,no_synthetic,q600,log_dest_amount_velocity_1h,0.04948882041824499
+Random Forest,no_synthetic,q600,is_transfer,0.003961855253793761
+Random Forest,no_synthetic,q600,log_amount,0.013768006869924554
+Random Forest,no_synthetic,q600,slog_oldbalanceOrg,0.1432680871158129
+Random Forest,no_synthetic,q600,slog_newbalanceOrig,0.06522885155162997
+Random Forest,no_synthetic,q600,slog_oldbalanceDest,0.011347788113290744
+Random Forest,no_synthetic,q600,slog_newbalanceDest,0.030001913998156594
+Random Forest,no_synthetic,q600,log_amount_ratio,0.25066158084432677
+Random Forest,no_synthetic,q600,slog_err_orig,0.26436456823410004
+Random Forest,no_synthetic,q600,slog_err_dest,0.042630816952048456
+Random Forest,no_synthetic,q600,orig_drained,0.09796299234987646
+Random Forest,no_synthetic,q600,dest_empty,0.04229351986624964
+Random Forest,no_synthetic,q600,log_amount_velocity_1h,0.020792738946981085
+Random Forest,no_synthetic,q600,log_dest_tx_count_1h,0.001522973148015985
+Random Forest,no_synthetic,q600,log_dest_amount_velocity_1h,0.012194306755793125
+XGBoost,no_synthetic,q600,is_transfer,0.0
+XGBoost,no_synthetic,q600,log_amount,0.0011796578022258343
+XGBoost,no_synthetic,q600,slog_oldbalanceOrg,0.021312830109187223
+XGBoost,no_synthetic,q600,slog_newbalanceOrig,0.18940977317947655
+XGBoost,no_synthetic,q600,slog_oldbalanceDest,0.0006418834371881867
+XGBoost,no_synthetic,q600,slog_newbalanceDest,0.0005120824313796098
+XGBoost,no_synthetic,q600,log_amount_ratio,0.13211509871103286
+XGBoost,no_synthetic,q600,slog_err_orig,0.5318747877743941
+XGBoost,no_synthetic,q600,slog_err_dest,0.0005445542778768557
+XGBoost,no_synthetic,q600,orig_drained,0.018456517405616633
+XGBoost,no_synthetic,q600,dest_empty,0.10373922341734879
+XGBoost,no_synthetic,q600,log_amount_velocity_1h,0.0
+XGBoost,no_synthetic,q600,log_dest_tx_count_1h,0.0
+XGBoost,no_synthetic,q600,log_dest_amount_velocity_1h,0.00021359145427332643
+Logistic Regression,no_artifacts,q600,is_transfer,0.12593728351274877
+Logistic Regression,no_artifacts,q600,log_amount,0.04528190445491219
+Logistic Regression,no_artifacts,q600,slog_oldbalanceDest,0.0007243704895671842
+Logistic Regression,no_artifacts,q600,slog_newbalanceDest,0.1843222388602352
+Logistic Regression,no_artifacts,q600,log_amount_velocity_1h,0.04528190445491219
+Logistic Regression,no_artifacts,q600,log_dest_tx_count_1h,0.04756601339862303
+Logistic Regression,no_artifacts,q600,log_dest_amount_velocity_1h,0.27155810525869784
+Logistic Regression,no_artifacts,q600,syn_is_new_device,0.10510347916731723
+Logistic Regression,no_artifacts,q600,syn_beneficiary_familiarity,0.13418421578786915
+Logistic Regression,no_artifacts,q600,syn_is_odd_hour,0.04004048461511737
+Random Forest,no_artifacts,q600,is_transfer,0.056544068540024674
+Random Forest,no_artifacts,q600,log_amount,0.11063839985823976
+Random Forest,no_artifacts,q600,slog_oldbalanceDest,0.1180619934713357
+Random Forest,no_artifacts,q600,slog_newbalanceDest,0.22925692899540925
+Random Forest,no_artifacts,q600,log_amount_velocity_1h,0.10867596674912003
+Random Forest,no_artifacts,q600,log_dest_tx_count_1h,0.009608915556108594
+Random Forest,no_artifacts,q600,log_dest_amount_velocity_1h,0.08937372108220841
+Random Forest,no_artifacts,q600,syn_is_new_device,0.10321553011896983
+Random Forest,no_artifacts,q600,syn_beneficiary_familiarity,0.1602247734200832
+Random Forest,no_artifacts,q600,syn_is_odd_hour,0.014399702208500554
+XGBoost,no_artifacts,q600,is_transfer,0.11020616934625072
+XGBoost,no_artifacts,q600,log_amount,0.08415633816225848
+XGBoost,no_artifacts,q600,slog_oldbalanceDest,0.0816021151066772
+XGBoost,no_artifacts,q600,slog_newbalanceDest,0.14396429705460206
+XGBoost,no_artifacts,q600,log_amount_velocity_1h,0.15228830958701564
+XGBoost,no_artifacts,q600,log_dest_tx_count_1h,0.04321012094066087
+XGBoost,no_artifacts,q600,log_dest_amount_velocity_1h,0.07742169100441147
+XGBoost,no_artifacts,q600,syn_is_new_device,0.16661383956434606
+XGBoost,no_artifacts,q600,syn_beneficiary_familiarity,0.09900390054302963
+XGBoost,no_artifacts,q600,syn_is_odd_hour,0.04153321869074786
+Logistic Regression,no_synthetic_no_artifacts,q600,is_transfer,0.1486635671476356
+Logistic Regression,no_synthetic_no_artifacts,q600,log_amount,0.06387632079666404
+Logistic Regression,no_synthetic_no_artifacts,q600,slog_oldbalanceDest,0.03193527959660486
+Logistic Regression,no_synthetic_no_artifacts,q600,slog_newbalanceDest,0.27289510508997195
+Logistic Regression,no_synthetic_no_artifacts,q600,log_amount_velocity_1h,0.06387632079666396
+Logistic Regression,no_synthetic_no_artifacts,q600,log_dest_tx_count_1h,0.09582485939562858
+Logistic Regression,no_synthetic_no_artifacts,q600,log_dest_amount_velocity_1h,0.322928547176831
+Random Forest,no_synthetic_no_artifacts,q600,is_transfer,0.08947117785741172
+Random Forest,no_synthetic_no_artifacts,q600,log_amount,0.1533385624579706
+Random Forest,no_synthetic_no_artifacts,q600,slog_oldbalanceDest,0.16004397021320013
+Random Forest,no_synthetic_no_artifacts,q600,slog_newbalanceDest,0.30135203435208396
+Random Forest,no_synthetic_no_artifacts,q600,log_amount_velocity_1h,0.1616925148722553
+Random Forest,no_synthetic_no_artifacts,q600,log_dest_tx_count_1h,0.0122385854476077
+Random Forest,no_synthetic_no_artifacts,q600,log_dest_amount_velocity_1h,0.12186315479947073
+XGBoost,no_synthetic_no_artifacts,q600,is_transfer,0.20422274635071852
+XGBoost,no_synthetic_no_artifacts,q600,log_amount,0.1354042491094861
+XGBoost,no_synthetic_no_artifacts,q600,slog_oldbalanceDest,0.13072161863452267
+XGBoost,no_synthetic_no_artifacts,q600,slog_newbalanceDest,0.23930969235709654
+XGBoost,no_synthetic_no_artifacts,q600,log_amount_velocity_1h,0.1167338906501938
+XGBoost,no_synthetic_no_artifacts,q600,log_dest_tx_count_1h,0.06209098033945934
+XGBoost,no_synthetic_no_artifacts,q600,log_dest_amount_velocity_1h,0.11151682255852306

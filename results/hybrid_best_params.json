@@ -1,0 +1,98 @@
+{
+  "Hybrid|no_artifacts|full": {
+    "C_meta": 0.01,
+    "val_pr_auc_seed0": 0.8852334553799903,
+    "quantum_features": [
+      "log_amount",
+      "slog_oldbalanceDest",
+      "slog_newbalanceDest",
+      "syn_is_new_device",
+      "syn_beneficiary_familiarity",
+      "syn_is_odd_hour"
+    ]
+  },
+  "Hybrid|no_artifacts|q600": {
+    "C_meta": 0.5,
+    "val_pr_auc_seed0": 0.8686167676457304,
+    "quantum_features": [
+      "log_amount",
+      "slog_oldbalanceDest",
+      "slog_newbalanceDest",
+      "syn_is_new_device",
+      "syn_beneficiary_familiarity",
+      "syn_is_odd_hour"
+    ]
+  },
+  "Hybrid|no_synthetic_no_artifacts|full": {
+    "C_meta": 0.01,
+    "val_pr_auc_seed0": 0.7721499752263529,
+    "quantum_features": [
+      "is_transfer",
+      "log_amount",
+      "slog_oldbalanceDest",
+      "slog_newbalanceDest",
+      "log_amount_velocity_1h",
+      "log_dest_tx_count_1h"
+    ]
+  },
+  "Hybrid|no_synthetic_no_artifacts|q600": {
+    "C_meta": 0.01,
+    "val_pr_auc_seed0": 0.7522210655848119,
+    "quantum_features": [
+      "is_transfer",
+      "log_amount",
+      "slog_oldbalanceDest",
+      "slog_newbalanceDest",
+      "log_amount_velocity_1h",
+      "log_dest_tx_count_1h"
+    ]
+  },
+  "Hybrid|all|full": {
+    "C_meta": 1.0,
+    "val_pr_auc_seed0": 0.9911170489301889,
+    "quantum_features": [
+      "is_transfer",
+      "log_amount_ratio",
+      "slog_err_orig",
+      "log_amount_velocity_1h",
+      "log_dest_tx_count_1h",
+      "syn_is_odd_hour"
+    ]
+  },
+  "Hybrid|all|q600": {
+    "C_meta": 1.0,
+    "val_pr_auc_seed0": 0.9911965167692868,
+    "quantum_features": [
+      "is_transfer",
+      "log_amount_ratio",
+      "slog_err_orig",
+      "log_amount_velocity_1h",
+      "log_dest_tx_count_1h",
+      "syn_is_odd_hour"
+    ]
+  },
+  "Hybrid|no_synthetic|full": {
+    "C_meta": 0.1,
+    "val_pr_auc_seed0": 0.9864441356063184,
+    "quantum_features": [
+      "is_transfer",
+      "log_amount",
+      "slog_newbalanceDest",
+      "log_amount_ratio",
+      "slog_err_orig",
+      "log_dest_tx_count_1h"
+    ]
+  },
+  "Hybrid|no_synthetic|q600": {
+    "C_meta": 0.01,
+    "val_pr_auc_seed0": 0.9871171601416486,
+    "quantum_features": [
+      "is_transfer",
+      "log_amount",
+      "slog_newbalanceDest",
+      "log_amount_ratio",
+      "slog_err_orig",
+      "log_dest_tx_count_1h"
+    ]
+  }
+}

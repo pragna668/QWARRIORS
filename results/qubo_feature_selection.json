@@ -1,0 +1,679 @@
+{
+  "metadata": {
+    "seed": 42,
+    "primary_k": 6,
+    "alpha": 1.0,
+    "beta": 0.5,
+    "qaoa_reps": 2,
+    "qaoa_shots": 2048,
+    "note": "All relevance/redundancy stats computed on TRAIN only; val PR-AUC uses val.csv only."
+  },
+  "selections": {
+    "no_artifacts": {
+      "4": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            1,
+            3,
+            7,
+            8
+          ],
+          "features": [
+            "log_amount",
+            "slog_newbalanceDest",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity"
+          ],
+          "qubo_energy": -1.882285065395891,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.8060208665435784,
+          "val_pr_auc_xgb_q600": 0.7867665484781323
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            1,
+            3,
+            7,
+            8
+          ],
+          "features": [
+            "log_amount",
+            "slog_newbalanceDest",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity"
+          ],
+          "qubo_energy": -1.8822850653958874,
+          "optimality_gap": 3.552713678800501e-15,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.8060208665435784,
+          "val_pr_auc_xgb_q600": 0.7867665484781323
+        },
+        "QAOA (p=2)": {
+          "family": "Simulated Quantum",
+          "indices": [
+            2,
+            3,
+            4,
+            8
+          ],
+          "features": [
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "log_amount_velocity_1h",
+            "syn_beneficiary_familiarity"
+          ],
+          "qubo_energy": -1.7302829731375624,
+          "optimality_gap": 0.1520020922583285,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.758046713887432,
+          "val_pr_auc_xgb_q600": 0.7182252867519514
+        }
+      },
+      "6": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9
+          ],
+          "features": [
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.896013400027499,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.8357121125669051,
+          "val_pr_auc_xgb_q600": 0.8062081182171044
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9
+          ],
+          "features": [
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.8960134000275062,
+          "optimality_gap": -7.105427357601002e-15,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.8357121125669051,
+          "val_pr_auc_xgb_q600": 0.8062081182171044
+        },
+        "QAOA (p=2)": {
+          "family": "Simulated Quantum",
+          "indices": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9
+          ],
+          "features": [
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.896013400027499,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.8357121125669051,
+          "val_pr_auc_xgb_q600": 0.8062081182171044
+        }
+      },
+      "8": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "log_dest_tx_count_1h",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.5960809265649232,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.892044005905154,
+          "val_pr_auc_xgb_q600": 0.868008703567158
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "log_dest_tx_count_1h",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.5960809265648805,
+          "optimality_gap": 4.263256414560601e-14,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.892044005905154,
+          "val_pr_auc_xgb_q600": 0.868008703567158
+        },
+        "QAOA (p=2)": {
+          "family": "Simulated Quantum",
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "features": [
+            "is_transfer",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "log_amount_velocity_1h",
+            "log_dest_tx_count_1h",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.59511638298261,
+          "optimality_gap": 0.0009645435823131265,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.8929746471377511,
+          "val_pr_auc_xgb_q600": 0.8661603587777815
+        }
+      }
+    },
+    "no_synthetic_no_artifacts": {
+      "4": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "features": [
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "log_dest_tx_count_1h"
+          ],
+          "qubo_energy": -1.4506218179148789,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.6769672348998532,
+          "val_pr_auc_xgb_q600": 0.6527366494282001
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "features": [
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "log_dest_tx_count_1h"
+          ],
+          "qubo_energy": -1.450621817914877,
+          "optimality_gap": 1.7763568394002505e-15,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.6769672348998532,
+          "val_pr_auc_xgb_q600": 0.6527366494282001
+        },
+        "QAOA (p=2)": {
+          "family": "Simulated Quantum",
+          "indices": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "features": [
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "log_dest_tx_count_1h"
+          ],
+          "qubo_energy": -1.4506218179148789,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.6769672348998532,
+          "val_pr_auc_xgb_q600": 0.6527366494282001
+        }
+      },
+      "6": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "log_amount_velocity_1h",
+            "log_dest_tx_count_1h"
+          ],
+          "qubo_energy": -0.8853503935487481,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.7747405763608946,
+          "val_pr_auc_xgb_q600": 0.754055395475496
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "log_amount_velocity_1h",
+            "log_dest_tx_count_1h"
+          ],
+          "qubo_energy": -0.8853503935487907,
+          "optimality_gap": -4.263256414560601e-14,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.7747405763608946,
+          "val_pr_auc_xgb_q600": 0.754055395475496
+        },
+        "QAOA (p=2)": {
+          "family": "Simulated Quantum",
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "log_amount_velocity_1h",
+            "log_dest_tx_count_1h"
+          ],
+          "qubo_energy": -0.8853503935487481,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.7747405763608946,
+          "val_pr_auc_xgb_q600": 0.754055395475496
+        }
+      }
+    },
+    "all": {
+      "4": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            0,
+            6,
+            7,
+            14
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount_ratio",
+            "slog_err_orig",
+            "syn_is_new_device"
+          ],
+          "qubo_energy": -1.3713401881798433,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9892779928504343,
+          "val_pr_auc_xgb_q600": 0.9863478173760125
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            0,
+            6,
+            7,
+            14
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount_ratio",
+            "slog_err_orig",
+            "syn_is_new_device"
+          ],
+          "qubo_energy": -1.3713401881799285,
+          "optimality_gap": -8.526512829121202e-14,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9892779928504343,
+          "val_pr_auc_xgb_q600": 0.9863478173760125
+        }
+      },
+      "6": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            0,
+            6,
+            7,
+            12,
+            14,
+            16
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount_ratio",
+            "slog_err_orig",
+            "log_dest_tx_count_1h",
+            "syn_is_new_device",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.2180025047448453,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9901975251964128,
+          "val_pr_auc_xgb_q600": 0.9878701221272994
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            0,
+            6,
+            7,
+            11,
+            12,
+            16
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount_ratio",
+            "slog_err_orig",
+            "log_amount_velocity_1h",
+            "log_dest_tx_count_1h",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.0847899070581164,
+          "optimality_gap": 0.13321259768672888,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9876473487998609,
+          "val_pr_auc_xgb_q600": 0.9845721955236222
+        }
+      },
+      "8": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            0,
+            6,
+            7,
+            11,
+            12,
+            14,
+            15,
+            16
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount_ratio",
+            "slog_err_orig",
+            "log_amount_velocity_1h",
+            "log_dest_tx_count_1h",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -0.7693412976130958,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.991630617911234,
+          "val_pr_auc_xgb_q600": 0.9903253234679035
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            0,
+            6,
+            7,
+            8,
+            12,
+            14,
+            15,
+            16
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount_ratio",
+            "slog_err_orig",
+            "slog_err_dest",
+            "log_dest_tx_count_1h",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -0.6607130679291906,
+          "optimality_gap": 0.10862822968390518,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9921811370612339,
+          "val_pr_auc_xgb_q600": 0.9904530375775558
+        }
+      }
+    },
+    "no_synthetic": {
+      "4": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            6,
+            7,
+            8,
+            13
+          ],
+          "features": [
+            "log_amount_ratio",
+            "slog_err_orig",
+            "slog_err_dest",
+            "log_dest_amount_velocity_1h"
+          ],
+          "qubo_energy": -1.3162434015852398,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9874030214728027,
+          "val_pr_auc_xgb_q600": 0.9857151164037621
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            6,
+            7,
+            8,
+            13
+          ],
+          "features": [
+            "log_amount_ratio",
+            "slog_err_orig",
+            "slog_err_dest",
+            "log_dest_amount_velocity_1h"
+          ],
+          "qubo_energy": -1.3162434015853037,
+          "optimality_gap": -6.394884621840902e-14,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9874030214728027,
+          "val_pr_auc_xgb_q600": 0.9857151164037621
+        }
+      },
+      "6": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            0,
+            1,
+            6,
+            7,
+            8,
+            12
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount",
+            "log_amount_ratio",
+            "slog_err_orig",
+            "slog_err_dest",
+            "log_dest_tx_count_1h"
+          ],
+          "qubo_energy": -0.8693865762327846,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9884463173067033,
+          "val_pr_auc_xgb_q600": 0.986318477140891
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            12
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount",
+            "slog_newbalanceDest",
+            "log_amount_ratio",
+            "slog_err_orig",
+            "log_dest_tx_count_1h"
+          ],
+          "qubo_energy": -0.842560267270418,
+          "optimality_gap": 0.026826308962366596,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9910344143777792,
+          "val_pr_auc_xgb_q600": 0.9875727964123406
+        }
+      },
+      "8": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            0,
+            1,
+            4,
+            6,
+            7,
+            8,
+            9,
+            12
+          ],
+          "features": [
+            "is_transfer",
+            "log_amount",
+            "slog_oldbalanceDest",
+            "log_amount_ratio",
+            "slog_err_orig",
+            "slog_err_dest",
+            "orig_drained",
+            "log_dest_tx_count_1h"
+          ],
+          "qubo_energy": 0.18864846401953628,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9866896676549626,
+          "val_pr_auc_xgb_q600": 0.9875473252111018
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            0,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12
+          ],
+          "features": [
+            "is_transfer",
+            "slog_oldbalanceDest",
+            "log_amount_ratio",
+            "slog_err_orig",
+            "slog_err_dest",
+            "orig_drained",
+            "log_amount_velocity_1h",
+            "log_dest_tx_count_1h"
+          ],
+          "qubo_energy": 0.18900238343328724,
+          "optimality_gap": 0.00035391941375095826,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.9872264272348499,
+          "val_pr_auc_xgb_q600": 0.985736475840957
+        }
+      }
+    }
+  }
+}

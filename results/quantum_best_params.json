@@ -1,0 +1,166 @@
+{
+  "QSVC|no_artifacts|q600": {
+    "params": {
+      "C": 1.0,
+      "fm_reps": 2,
+      "angle_scale": 0.1
+    },
+    "val_pr_auc_seed0": 0.7381900128261131
+  },
+  "QSVDD|no_artifacts|q600": {
+    "params": {
+      "nu": 0.03,
+      "fm_reps": 2,
+      "angle_scale": 0.1
+    },
+    "val_pr_auc_seed0": 0.7472860366904877
+  },
+  "VQC|no_artifacts|q600": {
+    "params": {
+      "fm_reps": 1,
+      "ansatz_reps": 2,
+      "angle_scale": 0.25,
+      "readout": "parity",
+      "maxiter": 120,
+      "n_starts": 1
+    },
+    "val_pr_auc_seed0": 0.6915123123032345
+  },
+  "RBF-SVM|no_artifacts|q600": {
+    "params": {
+      "C": 0.1,
+      "gamma": 0.1
+    },
+    "val_pr_auc_seed0": 0.754574677700181
+  },
+  "One-Class SVM|no_artifacts|q600": {
+    "params": {
+      "nu": 0.1,
+      "gamma": 0.5
+    },
+    "val_pr_auc_seed0": 0.7952298314182886
+  },
+  "QSVC|no_synthetic_no_artifacts|q600": {
+    "params": {
+      "C": 0.1,
+      "fm_reps": 1,
+      "angle_scale": 0.1
+    },
+    "val_pr_auc_seed0": 0.7388680218260149
+  },
+  "QSVDD|no_synthetic_no_artifacts|q600": {
+    "params": {
+      "nu": 0.03,
+      "fm_reps": 2,
+      "angle_scale": 0.1
+    },
+    "val_pr_auc_seed0": 0.6508464969689468
+  },
+  "VQC|no_synthetic_no_artifacts|q600": {
+    "params": {
+      "fm_reps": 1,
+      "ansatz_reps": 2,
+      "angle_scale": 0.1,
+      "readout": "parity",
+      "maxiter": 120,
+      "n_starts": 1
+    },
+    "val_pr_auc_seed0": 0.5355290665328456
+  },
+  "RBF-SVM|no_synthetic_no_artifacts|q600": {
+    "params": {
+      "C": 0.1,
+      "gamma": 0.1
+    },
+    "val_pr_auc_seed0": 0.7514685249810248
+  },
+  "One-Class SVM|no_synthetic_no_artifacts|q600": {
+    "params": {
+      "nu": 0.1,
+      "gamma": "scale"
+    },
+    "val_pr_auc_seed0": 0.6753247180165473
+  },
+  "QSVC|all|q600": {
+    "params": {
+      "C": 10.0,
+      "fm_reps": 1,
+      "angle_scale": 0.25
+    },
+    "val_pr_auc_seed0": 0.8709142883485332
+  },
+  "QSVDD|all|q600": {
+    "params": {
+      "nu": 0.03,
+      "fm_reps": 1,
+      "angle_scale": 0.1
+    },
+    "val_pr_auc_seed0": 0.5879998107080144
+  },
+  "VQC|all|q600": {
+    "params": {
+      "fm_reps": 1,
+      "ansatz_reps": 2,
+      "angle_scale": 0.1,
+      "readout": "parity",
+      "maxiter": 120,
+      "n_starts": 1
+    },
+    "val_pr_auc_seed0": 0.794635317949346
+  },
+  "RBF-SVM|all|q600": {
+    "params": {
+      "C": 10.0,
+      "gamma": 0.1
+    },
+    "val_pr_auc_seed0": 0.8501434262907519
+  },
+  "One-Class SVM|all|q600": {
+    "params": {
+      "nu": 0.05,
+      "gamma": 0.1
+    },
+    "val_pr_auc_seed0": 0.6020356796928603
+  },
+  "QSVC|no_synthetic|q600": {
+    "params": {
+      "C": 0.1,
+      "fm_reps": 2,
+      "angle_scale": 0.5
+    },
+    "val_pr_auc_seed0": 0.8506613101962763
+  },
+  "QSVDD|no_synthetic|q600": {
+    "params": {
+      "nu": 0.1,
+      "fm_reps": 1,
+      "angle_scale": 0.1
+    },
+    "val_pr_auc_seed0": 0.7175959009936324
+  },
+  "VQC|no_synthetic|q600": {
+    "params": {
+      "fm_reps": 1,
+      "ansatz_reps": 2,
+      "angle_scale": 0.1,
+      "readout": "parity",
+      "maxiter": 120,
+      "n_starts": 1
+    },
+    "val_pr_auc_seed0": 0.7171024993094643
+  },
+  "RBF-SVM|no_synthetic|q600": {
+    "params": {
+      "C": 10.0,
+      "gamma": 0.1
+    },
+    "val_pr_auc_seed0": 0.9045888868516259
+  },
+  "One-Class SVM|no_synthetic|q600": {
+    "params": {
+      "nu": 0.05,
+      "gamma": 0.1
+    },
+    "val_pr_auc_seed0": 0.7411841455771387
+  }
+}

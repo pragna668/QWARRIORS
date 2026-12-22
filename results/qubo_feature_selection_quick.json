@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "seed": 42,
+    "primary_k": 6,
+    "alpha": 1.0,
+    "beta": 0.5,
+    "qaoa_reps": 1,
+    "qaoa_shots": 1024,
+    "note": "All relevance/redundancy stats computed on TRAIN only; val PR-AUC uses val.csv only."
+  },
+  "selections": {
+    "no_artifacts": {
+      "6": {
+        "Exact": {
+          "family": "Classical Exact",
+          "indices": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9
+          ],
+          "features": [
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.896013400027499,
+          "optimality_gap": 0.0,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.8357121125669051,
+          "val_pr_auc_xgb_q600": 0.8062081182171044
+        },
+        "Simulated Annealing": {
+          "family": "Quantum-Inspired Classical",
+          "indices": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9
+          ],
+          "features": [
+            "log_amount",
+            "slog_oldbalanceDest",
+            "slog_newbalanceDest",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.8960134000275062,
+          "optimality_gap": -7.105427357601002e-15,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.8357121125669051,
+          "val_pr_auc_xgb_q600": 0.8062081182171044
+        },
+        "QAOA (p=1)": {
+          "family": "Simulated Quantum",
+          "indices": [
+            1,
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "features": [
+            "log_amount",
+            "slog_newbalanceDest",
+            "log_dest_tx_count_1h",
+            "syn_is_new_device",
+            "syn_beneficiary_familiarity",
+            "syn_is_odd_hour"
+          ],
+          "qubo_energy": -1.829621722106964,
+          "optimality_gap": 0.06639167792053513,
+          "feasible_found": true,
+          "val_pr_auc_xgb_full": 0.8143538579378387,
+          "val_pr_auc_xgb_q600": 0.7920109368267978
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "QSVC|no_artifacts|q600": {
+    "params": {
+      "C": 1.0,
+      "fm_reps": 1,
+      "angle_scale": 0.1
+    },
+    "val_pr_auc_seed0": 0.7142587740345738
+  },
+  "QSVDD|no_artifacts|q600": {
+    "params": {
+      "nu": 0.05,
+      "fm_reps": 1,
+      "angle_scale": 0.1
+    },
+    "val_pr_auc_seed0": 0.7236480600218818
+  },
+  "VQC|no_artifacts|q600": {
+    "params": {
+      "fm_reps": 1,
+      "ansatz_reps": 2,
+      "angle_scale": 0.25,
+      "readout": "local_q0",
+      "maxiter": 120,
+      "n_starts": 1
+    },
+    "val_pr_auc_seed0": 0.32913130011088404
+  },
+  "RBF-SVM|no_artifacts|q600": {
+    "params": {
+      "C": 1.0,
+      "gamma": "scale"
+    },
+    "val_pr_auc_seed0": 0.6089839157742968
+  },
+  "One-Class SVM|no_artifacts|q600": {
+    "params": {
+      "nu": 0.05,
+      "gamma": "scale"
+    },
+    "val_pr_auc_seed0": 0.7857648222610282
+  }
+}

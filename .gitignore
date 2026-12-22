@@ -1,0 +1,31 @@
+# Python environments
+.venv/
+.venv-*/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Private configuration
+.env
+.env.*
+
+# Datasets
+dataset/*.csv
+
+# Trained models
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE files
+.vscode/

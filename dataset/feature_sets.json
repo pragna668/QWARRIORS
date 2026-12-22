@@ -1,0 +1,58 @@
+{
+  "all": [
+    "is_transfer",
+    "log_amount",
+    "slog_oldbalanceOrg",
+    "slog_newbalanceOrig",
+    "slog_oldbalanceDest",
+    "slog_newbalanceDest",
+    "log_amount_ratio",
+    "slog_err_orig",
+    "slog_err_dest",
+    "orig_drained",
+    "dest_empty",
+    "log_amount_velocity_1h",
+    "log_dest_tx_count_1h",
+    "log_dest_amount_velocity_1h",
+    "syn_is_new_device",
+    "syn_beneficiary_familiarity",
+    "syn_is_odd_hour"
+  ],
+  "no_synthetic": [
+    "is_transfer",
+    "log_amount",
+    "slog_oldbalanceOrg",
+    "slog_newbalanceOrig",
+    "slog_oldbalanceDest",
+    "slog_newbalanceDest",
+    "log_amount_ratio",
+    "slog_err_orig",
+    "slog_err_dest",
+    "orig_drained",
+    "dest_empty",
+    "log_amount_velocity_1h",
+    "log_dest_tx_count_1h",
+    "log_dest_amount_velocity_1h"
+  ],
+  "no_artifacts": [
+    "is_transfer",
+    "log_amount",
+    "slog_oldbalanceDest",
+    "slog_newbalanceDest",
+    "log_amount_velocity_1h",
+    "log_dest_tx_count_1h",
+    "log_dest_amount_velocity_1h",
+    "syn_is_new_device",
+    "syn_beneficiary_familiarity",
+    "syn_is_odd_hour"
+  ],
+  "no_synthetic_no_artifacts": [
+    "is_transfer",
+    "log_amount",
+    "slog_oldbalanceDest",
+    "slog_newbalanceDest",
+    "log_amount_velocity_1h",
+    "log_dest_tx_count_1h",
+    "log_dest_amount_velocity_1h"
+  ]
+}

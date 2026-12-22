@@ -1,0 +1,2188 @@
+{
+  "models": [
+    {
+      "id": "Hybrid|all|full",
+      "name": "Hybrid",
+      "family": "Hybrid (Simulated Quantum + Classical)",
+      "supervision": "hybrid (supervised + one-class)",
+      "kind": "hybrid_stack",
+      "score_semantics": "Train-OOF stacked LogisticRegression over XGBoost, Isolation Forest, QSVC, and QSVDD (validation-calibrated thresholds)",
+      "artifact": "models/hybrid/hybrid__all__full.pkl",
+      "feature_set": "all",
+      "train_set": "full",
+      "n_features": 17,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "quantum_feature_names": [
+        "is_transfer",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 6,
+      "thresholds": {
+        "t_flag": 0.9947747832319355,
+        "t_high": 0.9947747832319355,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C_meta": 1.0
+      },
+      "seed": 0
+    },
+    {
+      "id": "Hybrid|all|q600",
+      "name": "Hybrid",
+      "family": "Hybrid (Simulated Quantum + Classical)",
+      "supervision": "hybrid (supervised + one-class)",
+      "kind": "hybrid_stack",
+      "score_semantics": "Train-OOF stacked LogisticRegression over XGBoost, Isolation Forest, QSVC, and QSVDD (validation-calibrated thresholds)",
+      "artifact": "models/hybrid/hybrid__all__q600.pkl",
+      "feature_set": "all",
+      "train_set": "q600",
+      "n_features": 17,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "quantum_feature_names": [
+        "is_transfer",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 6,
+      "thresholds": {
+        "t_flag": 0.02373705517570297,
+        "t_high": 0.02373705517570297,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C_meta": 1.0
+      },
+      "seed": 0
+    },
+    {
+      "id": "Hybrid|no_artifacts|full",
+      "name": "Hybrid",
+      "family": "Hybrid (Simulated Quantum + Classical)",
+      "supervision": "hybrid (supervised + one-class)",
+      "kind": "hybrid_stack",
+      "score_semantics": "Train-OOF stacked LogisticRegression over XGBoost, Isolation Forest, QSVC, and QSVDD (validation-calibrated thresholds)",
+      "artifact": "models/hybrid/hybrid__no_artifacts__full.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "full",
+      "n_features": 10,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "quantum_feature_names": [
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 6,
+      "thresholds": {
+        "t_flag": 0.7954497130872289,
+        "t_high": 0.8771750982490708,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C_meta": 0.01
+      },
+      "seed": 0
+    },
+    {
+      "id": "Hybrid|no_artifacts|q600",
+      "name": "Hybrid",
+      "family": "Hybrid (Simulated Quantum + Classical)",
+      "supervision": "hybrid (supervised + one-class)",
+      "kind": "hybrid_stack",
+      "score_semantics": "Train-OOF stacked LogisticRegression over XGBoost, Isolation Forest, QSVC, and QSVDD (validation-calibrated thresholds)",
+      "artifact": "models/hybrid/hybrid__no_artifacts__q600.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "q600",
+      "n_features": 10,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "quantum_feature_names": [
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 6,
+      "thresholds": {
+        "t_flag": 0.9711285498415029,
+        "t_high": 0.9711285498415029,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C_meta": 0.5
+      },
+      "seed": 0
+    },
+    {
+      "id": "Hybrid|no_synthetic_no_artifacts|full",
+      "name": "Hybrid",
+      "family": "Hybrid (Simulated Quantum + Classical)",
+      "supervision": "hybrid (supervised + one-class)",
+      "kind": "hybrid_stack",
+      "score_semantics": "Train-OOF stacked LogisticRegression over XGBoost, Isolation Forest, QSVC, and QSVDD (validation-calibrated thresholds)",
+      "artifact": "models/hybrid/hybrid__no_synthetic_no_artifacts__full.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "full",
+      "n_features": 7,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "quantum_feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 6,
+      "thresholds": {
+        "t_flag": 0.806331604525979,
+        "t_high": 0.806331604525979,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C_meta": 0.01
+      },
+      "seed": 0
+    },
+    {
+      "id": "Hybrid|no_synthetic_no_artifacts|q600",
+      "name": "Hybrid",
+      "family": "Hybrid (Simulated Quantum + Classical)",
+      "supervision": "hybrid (supervised + one-class)",
+      "kind": "hybrid_stack",
+      "score_semantics": "Train-OOF stacked LogisticRegression over XGBoost, Isolation Forest, QSVC, and QSVDD (validation-calibrated thresholds)",
+      "artifact": "models/hybrid/hybrid__no_synthetic_no_artifacts__q600.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "q600",
+      "n_features": 7,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "quantum_feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 6,
+      "thresholds": {
+        "t_flag": 0.7829047523843697,
+        "t_high": 0.7829047523843697,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C_meta": 0.01
+      },
+      "seed": 0
+    },
+    {
+      "id": "Hybrid|no_synthetic|full",
+      "name": "Hybrid",
+      "family": "Hybrid (Simulated Quantum + Classical)",
+      "supervision": "hybrid (supervised + one-class)",
+      "kind": "hybrid_stack",
+      "score_semantics": "Train-OOF stacked LogisticRegression over XGBoost, Isolation Forest, QSVC, and QSVDD (validation-calibrated thresholds)",
+      "artifact": "models/hybrid/hybrid__no_synthetic__full.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "full",
+      "n_features": 14,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "quantum_feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 6,
+      "thresholds": {
+        "t_flag": 0.9668146895848374,
+        "t_high": 0.9668146895848374,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C_meta": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "Hybrid|no_synthetic|q600",
+      "name": "Hybrid",
+      "family": "Hybrid (Simulated Quantum + Classical)",
+      "supervision": "hybrid (supervised + one-class)",
+      "kind": "hybrid_stack",
+      "score_semantics": "Train-OOF stacked LogisticRegression over XGBoost, Isolation Forest, QSVC, and QSVDD (validation-calibrated thresholds)",
+      "artifact": "models/hybrid/hybrid__no_synthetic__q600.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "q600",
+      "n_features": 14,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "quantum_feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 6,
+      "thresholds": {
+        "t_flag": 0.6890317870897417,
+        "t_high": 0.6890317870897417,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C_meta": 0.01
+      },
+      "seed": 0
+    },
+    {
+      "id": "Isolation Forest|all|full",
+      "name": "Isolation Forest",
+      "family": "Classical ML",
+      "supervision": "unsupervised",
+      "kind": "anomaly_iforest",
+      "score_semantics": "anomaly score mapped to (0,1) by sigmoid of a train z-score; NOT a probability",
+      "artifact": "models/classical/isolation_forest__all__full.pkl",
+      "feature_set": "all",
+      "train_set": "full",
+      "n_features": 17,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.8376084012334037,
+        "t_high": 0.8430154080508446,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 300,
+        "max_samples": 128,
+        "max_features": 1.0
+      },
+      "seed": 0
+    },
+    {
+      "id": "Isolation Forest|all|q600",
+      "name": "Isolation Forest",
+      "family": "Classical ML",
+      "supervision": "unsupervised",
+      "kind": "anomaly_iforest",
+      "score_semantics": "anomaly score mapped to (0,1) by sigmoid of a train z-score; NOT a probability",
+      "artifact": "models/classical/isolation_forest__all__q600.pkl",
+      "feature_set": "all",
+      "train_set": "q600",
+      "n_features": 17,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.8342636203821676,
+        "t_high": 0.8661157317406146,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 300,
+        "max_samples": 128,
+        "max_features": 1.0
+      },
+      "seed": 0
+    },
+    {
+      "id": "Isolation Forest|no_artifacts|full",
+      "name": "Isolation Forest",
+      "family": "Classical ML",
+      "supervision": "unsupervised",
+      "kind": "anomaly_iforest",
+      "score_semantics": "anomaly score mapped to (0,1) by sigmoid of a train z-score; NOT a probability",
+      "artifact": "models/classical/isolation_forest__no_artifacts__full.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "full",
+      "n_features": 10,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.7848051689622378,
+        "t_high": 0.8703576533422573,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 300,
+        "max_samples": 128,
+        "max_features": 1.0
+      },
+      "seed": 0
+    },
+    {
+      "id": "Isolation Forest|no_artifacts|q600",
+      "name": "Isolation Forest",
+      "family": "Classical ML",
+      "supervision": "unsupervised",
+      "kind": "anomaly_iforest",
+      "score_semantics": "anomaly score mapped to (0,1) by sigmoid of a train z-score; NOT a probability",
+      "artifact": "models/classical/isolation_forest__no_artifacts__q600.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "q600",
+      "n_features": 10,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.7876518914577302,
+        "t_high": 0.8755304126393565,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 300,
+        "max_samples": 128,
+        "max_features": 1.0
+      },
+      "seed": 0
+    },
+    {
+      "id": "Isolation Forest|no_synthetic_no_artifacts|full",
+      "name": "Isolation Forest",
+      "family": "Classical ML",
+      "supervision": "unsupervised",
+      "kind": "anomaly_iforest",
+      "score_semantics": "anomaly score mapped to (0,1) by sigmoid of a train z-score; NOT a probability",
+      "artifact": "models/classical/isolation_forest__no_synthetic_no_artifacts__full.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "full",
+      "n_features": 7,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.8201926532975415,
+        "t_high": 0.9045018445621873,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 100,
+        "max_samples": 128,
+        "max_features": 1.0
+      },
+      "seed": 0
+    },
+    {
+      "id": "Isolation Forest|no_synthetic_no_artifacts|q600",
+      "name": "Isolation Forest",
+      "family": "Classical ML",
+      "supervision": "unsupervised",
+      "kind": "anomaly_iforest",
+      "score_semantics": "anomaly score mapped to (0,1) by sigmoid of a train z-score; NOT a probability",
+      "artifact": "models/classical/isolation_forest__no_synthetic_no_artifacts__q600.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "q600",
+      "n_features": 7,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.821852284474644,
+        "t_high": 0.9025862342364943,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 300,
+        "max_samples": 128,
+        "max_features": 1.0
+      },
+      "seed": 0
+    },
+    {
+      "id": "Isolation Forest|no_synthetic|full",
+      "name": "Isolation Forest",
+      "family": "Classical ML",
+      "supervision": "unsupervised",
+      "kind": "anomaly_iforest",
+      "score_semantics": "anomaly score mapped to (0,1) by sigmoid of a train z-score; NOT a probability",
+      "artifact": "models/classical/isolation_forest__no_synthetic__full.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "full",
+      "n_features": 14,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.8762509460457825,
+        "t_high": 0.8843250578476234,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 300,
+        "max_samples": 128,
+        "max_features": 1.0
+      },
+      "seed": 0
+    },
+    {
+      "id": "Isolation Forest|no_synthetic|q600",
+      "name": "Isolation Forest",
+      "family": "Classical ML",
+      "supervision": "unsupervised",
+      "kind": "anomaly_iforest",
+      "score_semantics": "anomaly score mapped to (0,1) by sigmoid of a train z-score; NOT a probability",
+      "artifact": "models/classical/isolation_forest__no_synthetic__q600.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "q600",
+      "n_features": 14,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.8733149115501596,
+        "t_high": 0.8733149115501596,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 300,
+        "max_samples": 128,
+        "max_features": 1.0
+      },
+      "seed": 0
+    },
+    {
+      "id": "Logistic Regression|all|full",
+      "name": "Logistic Regression",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/logistic_regression__all__full.pkl",
+      "feature_set": "all",
+      "train_set": "full",
+      "n_features": 17,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.6046848302251389,
+        "t_high": 0.6046848302251389,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.01
+      },
+      "seed": 0
+    },
+    {
+      "id": "Logistic Regression|all|q600",
+      "name": "Logistic Regression",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/logistic_regression__all__q600.pkl",
+      "feature_set": "all",
+      "train_set": "q600",
+      "n_features": 17,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.5963885329613368,
+        "t_high": 0.5963885329613368,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "Logistic Regression|no_artifacts|full",
+      "name": "Logistic Regression",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/logistic_regression__no_artifacts__full.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "full",
+      "n_features": 10,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.7061107170507009,
+        "t_high": 0.8447281734429605,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.01
+      },
+      "seed": 0
+    },
+    {
+      "id": "Logistic Regression|no_artifacts|q600",
+      "name": "Logistic Regression",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/logistic_regression__no_artifacts__q600.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "q600",
+      "n_features": 10,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.6011717134550667,
+        "t_high": 0.7485969697195543,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.01
+      },
+      "seed": 0
+    },
+    {
+      "id": "Logistic Regression|no_synthetic_no_artifacts|full",
+      "name": "Logistic Regression",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/logistic_regression__no_synthetic_no_artifacts__full.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "full",
+      "n_features": 7,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.6957763442745184,
+        "t_high": 0.6957763442745184,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "Logistic Regression|no_synthetic_no_artifacts|q600",
+      "name": "Logistic Regression",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/logistic_regression__no_synthetic_no_artifacts__q600.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "q600",
+      "n_features": 7,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.5934092080464911,
+        "t_high": 0.5934092080464911,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "Logistic Regression|no_synthetic|full",
+      "name": "Logistic Regression",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/logistic_regression__no_synthetic__full.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "full",
+      "n_features": 14,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.3779934986369693,
+        "t_high": 0.3779934986369693,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.01
+      },
+      "seed": 0
+    },
+    {
+      "id": "Logistic Regression|no_synthetic|q600",
+      "name": "Logistic Regression",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/logistic_regression__no_synthetic__q600.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "q600",
+      "n_features": 14,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.5011612594173535,
+        "t_high": 0.5011612594173535,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "One-Class SVM|all|q600",
+      "name": "One-Class SVM",
+      "family": "Classical ML",
+      "supervision": "one-class (legit only)",
+      "kind": "anomaly_iforest",
+      "score_semantics": "Classical RBF one-class anomaly score mapped to (0,1) via train z-score sigmoid; NOT a probability",
+      "artifact": "models/quantum/one_class_svm__all__q600.pkl",
+      "feature_set": "all",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 0,
+      "n_support_vectors": 36,
+      "thresholds": {
+        "t_flag": 0.7590423417208924,
+        "t_high": 0.9267689100696943,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "nu": 0.05,
+        "gamma": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "One-Class SVM|no_artifacts|q600",
+      "name": "One-Class SVM",
+      "family": "Classical ML",
+      "supervision": "one-class (legit only)",
+      "kind": "anomaly_iforest",
+      "score_semantics": "Classical RBF one-class anomaly score mapped to (0,1) via train z-score sigmoid; NOT a probability",
+      "artifact": "models/quantum/one_class_svm__no_artifacts__q600.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 0,
+      "n_support_vectors": 86,
+      "thresholds": {
+        "t_flag": 0.8991432379251318,
+        "t_high": 0.9106879477452369,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "nu": 0.1,
+        "gamma": 0.5
+      },
+      "seed": 0
+    },
+    {
+      "id": "One-Class SVM|no_synthetic_no_artifacts|q600",
+      "name": "One-Class SVM",
+      "family": "Classical ML",
+      "supervision": "one-class (legit only)",
+      "kind": "anomaly_iforest",
+      "score_semantics": "Classical RBF one-class anomaly score mapped to (0,1) via train z-score sigmoid; NOT a probability",
+      "artifact": "models/quantum/one_class_svm__no_synthetic_no_artifacts__q600.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 0,
+      "n_support_vectors": 67,
+      "thresholds": {
+        "t_flag": 0.5958242104354448,
+        "t_high": 0.9284600263320135,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "nu": 0.1,
+        "gamma": "scale"
+      },
+      "seed": 0
+    },
+    {
+      "id": "One-Class SVM|no_synthetic|q600",
+      "name": "One-Class SVM",
+      "family": "Classical ML",
+      "supervision": "one-class (legit only)",
+      "kind": "anomaly_iforest",
+      "score_semantics": "Classical RBF one-class anomaly score mapped to (0,1) via train z-score sigmoid; NOT a probability",
+      "artifact": "models/quantum/one_class_svm__no_synthetic__q600.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 0,
+      "n_support_vectors": 36,
+      "thresholds": {
+        "t_flag": 0.6033226700800365,
+        "t_high": 0.7624998179777744,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "nu": 0.05,
+        "gamma": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "QSVC|all|q600",
+      "name": "QSVC",
+      "family": "Simulated Quantum",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Platt-calibrated SVM probability on ZZFeatureMap statevector fidelity kernel",
+      "artifact": "models/quantum/qsvc__all__q600.pkl",
+      "feature_set": "all",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": 135,
+      "thresholds": {
+        "t_flag": 0.3463768845604805,
+        "t_high": 0.46893512926118947,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 10.0,
+        "fm_reps": 1,
+        "angle_scale": 0.25
+      },
+      "seed": 0
+    },
+    {
+      "id": "QSVC|no_artifacts|q600",
+      "name": "QSVC",
+      "family": "Simulated Quantum",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Platt-calibrated SVM probability on ZZFeatureMap statevector fidelity kernel",
+      "artifact": "models/quantum/qsvc__no_artifacts__q600.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": 224,
+      "thresholds": {
+        "t_flag": 0.3324609562159838,
+        "t_high": 0.5801769433513461,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 1.0,
+        "fm_reps": 2,
+        "angle_scale": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "QSVC|no_synthetic_no_artifacts|q600",
+      "name": "QSVC",
+      "family": "Simulated Quantum",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Platt-calibrated SVM probability on ZZFeatureMap statevector fidelity kernel",
+      "artifact": "models/quantum/qsvc__no_synthetic_no_artifacts__q600.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": 363,
+      "thresholds": {
+        "t_flag": 0.3151497249877158,
+        "t_high": 0.3151497249877158,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.1,
+        "fm_reps": 1,
+        "angle_scale": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "QSVC|no_synthetic|q600",
+      "name": "QSVC",
+      "family": "Simulated Quantum",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Platt-calibrated SVM probability on ZZFeatureMap statevector fidelity kernel",
+      "artifact": "models/quantum/qsvc__no_synthetic__q600.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": 400,
+      "thresholds": {
+        "t_flag": 0.6216023377591676,
+        "t_high": 0.6216023377591676,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.1,
+        "fm_reps": 2,
+        "angle_scale": 0.5
+      },
+      "seed": 0
+    },
+    {
+      "id": "QSVDD|all|q600",
+      "name": "QSVDD",
+      "family": "Simulated Quantum",
+      "supervision": "one-class (legit only)",
+      "kind": "anomaly_iforest",
+      "score_semantics": "One-class quantum fidelity anomaly score mapped to (0,1) via train z-score sigmoid; NOT a probability",
+      "artifact": "models/quantum/qsvdd__all__q600.pkl",
+      "feature_set": "all",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": 40,
+      "thresholds": {
+        "t_flag": 0.689145336872635,
+        "t_high": 0.9467988996624657,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "nu": 0.03,
+        "fm_reps": 1,
+        "angle_scale": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "QSVDD|no_artifacts|q600",
+      "name": "QSVDD",
+      "family": "Simulated Quantum",
+      "supervision": "one-class (legit only)",
+      "kind": "anomaly_iforest",
+      "score_semantics": "One-class quantum fidelity anomaly score mapped to (0,1) via train z-score sigmoid; NOT a probability",
+      "artifact": "models/quantum/qsvdd__no_artifacts__q600.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": 43,
+      "thresholds": {
+        "t_flag": 0.7971300980609282,
+        "t_high": 0.8723861371257948,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "nu": 0.03,
+        "fm_reps": 2,
+        "angle_scale": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "QSVDD|no_synthetic_no_artifacts|q600",
+      "name": "QSVDD",
+      "family": "Simulated Quantum",
+      "supervision": "one-class (legit only)",
+      "kind": "anomaly_iforest",
+      "score_semantics": "One-class quantum fidelity anomaly score mapped to (0,1) via train z-score sigmoid; NOT a probability",
+      "artifact": "models/quantum/qsvdd__no_synthetic_no_artifacts__q600.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": 45,
+      "thresholds": {
+        "t_flag": 0.5652098536190582,
+        "t_high": 0.814537463480832,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "nu": 0.03,
+        "fm_reps": 2,
+        "angle_scale": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "QSVDD|no_synthetic|q600",
+      "name": "QSVDD",
+      "family": "Simulated Quantum",
+      "supervision": "one-class (legit only)",
+      "kind": "anomaly_iforest",
+      "score_semantics": "One-class quantum fidelity anomaly score mapped to (0,1) via train z-score sigmoid; NOT a probability",
+      "artifact": "models/quantum/qsvdd__no_synthetic__q600.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": 66,
+      "thresholds": {
+        "t_flag": 0.7443067128317145,
+        "t_high": 0.8522258639920265,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "nu": 0.1,
+        "fm_reps": 1,
+        "angle_scale": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "RBF-SVM|all|q600",
+      "name": "RBF-SVM",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Platt-calibrated SVM probability on classical RBF kernel (counterpart to QSVC)",
+      "artifact": "models/quantum/rbf_svm__all__q600.pkl",
+      "feature_set": "all",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 0,
+      "n_support_vectors": 92,
+      "thresholds": {
+        "t_flag": 0.5412793118369053,
+        "t_high": 0.5412793118369053,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 10.0,
+        "gamma": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "RBF-SVM|no_artifacts|q600",
+      "name": "RBF-SVM",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Platt-calibrated SVM probability on classical RBF kernel (counterpart to QSVC)",
+      "artifact": "models/quantum/rbf_svm__no_artifacts__q600.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 0,
+      "n_support_vectors": 301,
+      "thresholds": {
+        "t_flag": 0.5320443353617853,
+        "t_high": 0.6517344258034479,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.1,
+        "gamma": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "RBF-SVM|no_synthetic_no_artifacts|q600",
+      "name": "RBF-SVM",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Platt-calibrated SVM probability on classical RBF kernel (counterpart to QSVC)",
+      "artifact": "models/quantum/rbf_svm__no_synthetic_no_artifacts__q600.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 0,
+      "n_support_vectors": 320,
+      "thresholds": {
+        "t_flag": 0.5770400919369342,
+        "t_high": 0.5770400919369342,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 0.1,
+        "gamma": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "RBF-SVM|no_synthetic|q600",
+      "name": "RBF-SVM",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Platt-calibrated SVM probability on classical RBF kernel (counterpart to QSVC)",
+      "artifact": "models/quantum/rbf_svm__no_synthetic__q600.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 0,
+      "n_support_vectors": 81,
+      "thresholds": {
+        "t_flag": 0.5509975723299191,
+        "t_high": 0.5607626639174544,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "C": 10.0,
+        "gamma": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "Random Forest|all|full",
+      "name": "Random Forest",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/random_forest__all__full.pkl",
+      "feature_set": "all",
+      "train_set": "full",
+      "n_features": 17,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.9027417861285647,
+        "t_high": 0.9027417861285647,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 400,
+        "max_depth": null,
+        "min_samples_leaf": 5
+      },
+      "seed": 0
+    },
+    {
+      "id": "Random Forest|all|q600",
+      "name": "Random Forest",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/random_forest__all__q600.pkl",
+      "feature_set": "all",
+      "train_set": "q600",
+      "n_features": 17,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.32,
+        "t_high": 0.32,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "seed": 0
+    },
+    {
+      "id": "Random Forest|no_artifacts|full",
+      "name": "Random Forest",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/random_forest__no_artifacts__full.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "full",
+      "n_features": 10,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.5449346325055832,
+        "t_high": 0.5449346325055832,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 400,
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      },
+      "seed": 0
+    },
+    {
+      "id": "Random Forest|no_artifacts|q600",
+      "name": "Random Forest",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/random_forest__no_artifacts__q600.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "q600",
+      "n_features": 10,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.3586417717523777,
+        "t_high": 0.38975483776493325,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 400,
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      },
+      "seed": 0
+    },
+    {
+      "id": "Random Forest|no_synthetic_no_artifacts|full",
+      "name": "Random Forest",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/random_forest__no_synthetic_no_artifacts__full.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "full",
+      "n_features": 7,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.5989019175503416,
+        "t_high": 0.5989019175503416,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 400,
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      },
+      "seed": 0
+    },
+    {
+      "id": "Random Forest|no_synthetic_no_artifacts|q600",
+      "name": "Random Forest",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/random_forest__no_synthetic_no_artifacts__q600.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "q600",
+      "n_features": 7,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.6186339394959537,
+        "t_high": 0.6186339394959537,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 400,
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      },
+      "seed": 0
+    },
+    {
+      "id": "Random Forest|no_synthetic|full",
+      "name": "Random Forest",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/random_forest__no_synthetic__full.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "full",
+      "n_features": 14,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.8716539713014884,
+        "t_high": 0.8716539713014884,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 400,
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      },
+      "seed": 0
+    },
+    {
+      "id": "Random Forest|no_synthetic|q600",
+      "name": "Random Forest",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/random_forest__no_synthetic__q600.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "q600",
+      "n_features": 14,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.5125870991115711,
+        "t_high": 0.5125870991115711,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 5
+      },
+      "seed": 0
+    },
+    {
+      "id": "VQC|all|q600",
+      "name": "VQC",
+      "family": "Simulated Quantum",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Exact statevector readout probability from ZZFeatureMap + RealAmplitudes variational circuit",
+      "artifact": "models/quantum/vqc__all__q600.pkl",
+      "feature_set": "all",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": null,
+      "thresholds": {
+        "t_flag": 0.533426975141236,
+        "t_high": 0.6327325076479209,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "fm_reps": 1,
+        "ansatz_reps": 2,
+        "angle_scale": 0.1,
+        "readout": "parity",
+        "maxiter": 120,
+        "n_starts": 1
+      },
+      "seed": 0
+    },
+    {
+      "id": "VQC|no_artifacts|q600",
+      "name": "VQC",
+      "family": "Simulated Quantum",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Exact statevector readout probability from ZZFeatureMap + RealAmplitudes variational circuit",
+      "artifact": "models/quantum/vqc__no_artifacts__q600.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": null,
+      "thresholds": {
+        "t_flag": 0.474906705433264,
+        "t_high": 0.5047399584936443,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "fm_reps": 1,
+        "ansatz_reps": 2,
+        "angle_scale": 0.25,
+        "readout": "parity",
+        "maxiter": 120,
+        "n_starts": 1
+      },
+      "seed": 0
+    },
+    {
+      "id": "VQC|no_synthetic_no_artifacts|q600",
+      "name": "VQC",
+      "family": "Simulated Quantum",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Exact statevector readout probability from ZZFeatureMap + RealAmplitudes variational circuit",
+      "artifact": "models/quantum/vqc__no_synthetic_no_artifacts__q600.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": null,
+      "thresholds": {
+        "t_flag": 0.6407571499716673,
+        "t_high": 0.6407571499716673,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "fm_reps": 1,
+        "ansatz_reps": 2,
+        "angle_scale": 0.1,
+        "readout": "parity",
+        "maxiter": 120,
+        "n_starts": 1
+      },
+      "seed": 0
+    },
+    {
+      "id": "VQC|no_synthetic|q600",
+      "name": "VQC",
+      "family": "Simulated Quantum",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "Exact statevector readout probability from ZZFeatureMap + RealAmplitudes variational circuit",
+      "artifact": "models/quantum/vqc__no_synthetic__q600.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "q600",
+      "n_features": 6,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "log_dest_tx_count_1h"
+      ],
+      "n_qubits": 6,
+      "n_support_vectors": null,
+      "thresholds": {
+        "t_flag": 0.621875001367819,
+        "t_high": 0.7036954903246486,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "fm_reps": 1,
+        "ansatz_reps": 2,
+        "angle_scale": 0.1,
+        "readout": "parity",
+        "maxiter": 120,
+        "n_starts": 1
+      },
+      "seed": 0
+    },
+    {
+      "id": "XGBoost|all|full",
+      "name": "XGBoost",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/xgboost__all__full.pkl",
+      "feature_set": "all",
+      "train_set": "full",
+      "n_features": 17,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.9932743310928345,
+        "t_high": 0.9932743310928345,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "max_depth": 4,
+        "n_estimators": 300,
+        "learning_rate": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "XGBoost|all|q600",
+      "name": "XGBoost",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/xgboost__all__q600.pkl",
+      "feature_set": "all",
+      "train_set": "q600",
+      "n_features": 17,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.9447783827781677,
+        "t_high": 0.9447783827781677,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "max_depth": 4,
+        "n_estimators": 300,
+        "learning_rate": 0.05
+      },
+      "seed": 0
+    },
+    {
+      "id": "XGBoost|no_artifacts|full",
+      "name": "XGBoost",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/xgboost__no_artifacts__full.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "full",
+      "n_features": 10,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.7779655456542969,
+        "t_high": 0.7779655456542969,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "max_depth": 4,
+        "n_estimators": 100,
+        "learning_rate": 0.05
+      },
+      "seed": 0
+    },
+    {
+      "id": "XGBoost|no_artifacts|q600",
+      "name": "XGBoost",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/xgboost__no_artifacts__q600.pkl",
+      "feature_set": "no_artifacts",
+      "train_set": "q600",
+      "n_features": 10,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h",
+        "syn_is_new_device",
+        "syn_beneficiary_familiarity",
+        "syn_is_odd_hour"
+      ],
+      "thresholds": {
+        "t_flag": 0.720757246017456,
+        "t_high": 0.720757246017456,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "max_depth": 4,
+        "n_estimators": 100,
+        "learning_rate": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "XGBoost|no_synthetic_no_artifacts|full",
+      "name": "XGBoost",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/xgboost__no_synthetic_no_artifacts__full.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "full",
+      "n_features": 7,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.9226647019386292,
+        "t_high": 0.9226647019386292,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "max_depth": 4,
+        "n_estimators": 100,
+        "learning_rate": 0.05
+      },
+      "seed": 0
+    },
+    {
+      "id": "XGBoost|no_synthetic_no_artifacts|q600",
+      "name": "XGBoost",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/xgboost__no_synthetic_no_artifacts__q600.pkl",
+      "feature_set": "no_synthetic_no_artifacts",
+      "train_set": "q600",
+      "n_features": 7,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.8702341318130493,
+        "t_high": 0.8702341318130493,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "max_depth": 4,
+        "n_estimators": 100,
+        "learning_rate": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "XGBoost|no_synthetic|full",
+      "name": "XGBoost",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/xgboost__no_synthetic__full.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "full",
+      "n_features": 14,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.9954869151115417,
+        "t_high": 0.9954869151115417,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "max_depth": 4,
+        "n_estimators": 300,
+        "learning_rate": 0.1
+      },
+      "seed": 0
+    },
+    {
+      "id": "XGBoost|no_synthetic|q600",
+      "name": "XGBoost",
+      "family": "Classical ML",
+      "supervision": "supervised",
+      "kind": "proba",
+      "score_semantics": "class-weighted probability (not calibrated)",
+      "artifact": "models/classical/xgboost__no_synthetic__q600.pkl",
+      "feature_set": "no_synthetic",
+      "train_set": "q600",
+      "n_features": 14,
+      "feature_names": [
+        "is_transfer",
+        "log_amount",
+        "slog_oldbalanceOrg",
+        "slog_newbalanceOrig",
+        "slog_oldbalanceDest",
+        "slog_newbalanceDest",
+        "log_amount_ratio",
+        "slog_err_orig",
+        "slog_err_dest",
+        "orig_drained",
+        "dest_empty",
+        "log_amount_velocity_1h",
+        "log_dest_tx_count_1h",
+        "log_dest_amount_velocity_1h"
+      ],
+      "thresholds": {
+        "t_flag": 0.020641708746552467,
+        "t_high": 0.020641708746552467,
+        "fpr_target": 0.01
+      },
+      "best_params": {
+        "max_depth": 6,
+        "n_estimators": 300,
+        "learning_rate": 0.05
+      },
+      "seed": 0
+    }
+  ]
+}

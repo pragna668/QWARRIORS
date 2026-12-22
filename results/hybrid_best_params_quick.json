@@ -1,0 +1,14 @@
+{
+  "Hybrid|no_artifacts|q600": {
+    "C_meta": 1.0,
+    "val_pr_auc_seed0": 0.868385781715498,
+    "quantum_features": [
+      "log_amount",
+      "slog_oldbalanceDest",
+      "slog_newbalanceDest",
+      "syn_is_new_device",
+      "syn_beneficiary_familiarity",
+      "syn_is_odd_hour"
+    ]
+  }
+}

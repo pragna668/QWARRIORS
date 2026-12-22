@@ -1,0 +1,242 @@
+{
+  "Logistic Regression|all|full": {
+    "params": {
+      "C": 1.0
+    },
+    "val_pr_auc_seed0": 0.9879552889858233
+  },
+  "Random Forest|all|full": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    },
+    "val_pr_auc_seed0": 0.9885572519083969
+  },
+  "XGBoost|all|full": {
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 100,
+      "learning_rate": 0.1
+    },
+    "val_pr_auc_seed0": 0.9897487507176486
+  },
+  "Isolation Forest|all|full": {
+    "params": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 1.0
+    },
+    "val_pr_auc_seed0": 0.6950552433170271
+  },
+  "Logistic Regression|no_synthetic|full": {
+    "params": {
+      "C": 1.0
+    },
+    "val_pr_auc_seed0": 0.983272769831789
+  },
+  "Random Forest|no_synthetic|full": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    },
+    "val_pr_auc_seed0": 0.982
+  },
+  "XGBoost|no_synthetic|full": {
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 100,
+      "learning_rate": 0.1
+    },
+    "val_pr_auc_seed0": 0.9898806601410861
+  },
+  "Isolation Forest|no_synthetic|full": {
+    "params": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 1.0
+    },
+    "val_pr_auc_seed0": 0.5656657839979097
+  },
+  "Logistic Regression|no_artifacts|full": {
+    "params": {
+      "C": 1.0
+    },
+    "val_pr_auc_seed0": 0.7919745014614802
+  },
+  "Random Forest|no_artifacts|full": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    },
+    "val_pr_auc_seed0": 0.8872544290307743
+  },
+  "XGBoost|no_artifacts|full": {
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 100,
+      "learning_rate": 0.1
+    },
+    "val_pr_auc_seed0": 0.8882758614058552
+  },
+  "Isolation Forest|no_artifacts|full": {
+    "params": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 1.0
+    },
+    "val_pr_auc_seed0": 0.6912518617121006
+  },
+  "Logistic Regression|no_synthetic_no_artifacts|full": {
+    "params": {
+      "C": 1.0
+    },
+    "val_pr_auc_seed0": 0.656915736931373
+  },
+  "Random Forest|no_synthetic_no_artifacts|full": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    },
+    "val_pr_auc_seed0": 0.7676065225288048
+  },
+  "XGBoost|no_synthetic_no_artifacts|full": {
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 100,
+      "learning_rate": 0.1
+    },
+    "val_pr_auc_seed0": 0.7715447238021618
+  },
+  "Isolation Forest|no_synthetic_no_artifacts|full": {
+    "params": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 1.0
+    },
+    "val_pr_auc_seed0": 0.5308387364058733
+  },
+  "Logistic Regression|all|q600": {
+    "params": {
+      "C": 1.0
+    },
+    "val_pr_auc_seed0": 0.9901504861861399
+  },
+  "Random Forest|all|q600": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    },
+    "val_pr_auc_seed0": 0.9905192307692308
+  },
+  "XGBoost|all|q600": {
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 100,
+      "learning_rate": 0.1
+    },
+    "val_pr_auc_seed0": 0.9899544692352151
+  },
+  "Isolation Forest|all|q600": {
+    "params": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 1.0
+    },
+    "val_pr_auc_seed0": 0.721622175977975
+  },
+  "Logistic Regression|no_synthetic|q600": {
+    "params": {
+      "C": 1.0
+    },
+    "val_pr_auc_seed0": 0.9832665518038367
+  },
+  "Random Forest|no_synthetic|q600": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    },
+    "val_pr_auc_seed0": 0.9853612334801762
+  },
+  "XGBoost|no_synthetic|q600": {
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 100,
+      "learning_rate": 0.1
+    },
+    "val_pr_auc_seed0": 0.9887947271337829
+  },
+  "Isolation Forest|no_synthetic|q600": {
+    "params": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 1.0
+    },
+    "val_pr_auc_seed0": 0.5790176095317167
+  },
+  "Logistic Regression|no_artifacts|q600": {
+    "params": {
+      "C": 1.0
+    },
+    "val_pr_auc_seed0": 0.7809728810939436
+  },
+  "Random Forest|no_artifacts|q600": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    },
+    "val_pr_auc_seed0": 0.854606018874308
+  },
+  "XGBoost|no_artifacts|q600": {
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 100,
+      "learning_rate": 0.1
+    },
+    "val_pr_auc_seed0": 0.8642208319965148
+  },
+  "Isolation Forest|no_artifacts|q600": {
+    "params": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 1.0
+    },
+    "val_pr_auc_seed0": 0.6849555806079328
+  },
+  "Logistic Regression|no_synthetic_no_artifacts|q600": {
+    "params": {
+      "C": 1.0
+    },
+    "val_pr_auc_seed0": 0.6454349635250018
+  },
+  "Random Forest|no_synthetic_no_artifacts|q600": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    },
+    "val_pr_auc_seed0": 0.7491958963543945
+  },
+  "XGBoost|no_synthetic_no_artifacts|q600": {
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 100,
+      "learning_rate": 0.1
+    },
+    "val_pr_auc_seed0": 0.747188060673504
+  },
+  "Isolation Forest|no_synthetic_no_artifacts|q600": {
+    "params": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 1.0
+    },
+    "val_pr_auc_seed0": 0.5111448965642882
+  }
+}
